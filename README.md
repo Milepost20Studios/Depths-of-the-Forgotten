@@ -8,7 +8,7 @@
 
 **Public Beta 0.1.0 is in preparation.** The first download will be available on itch.io. I’ll post the link here when the build is ready.
 
-[Read announcements](https://github.com/Milepost20Studios/Depths-of-the-Forgotten/discussions/categories/announcements) · [Join the discussion](https://github.com/Milepost20Studios/Depths-of-the-Forgotten/discussions) · [Browse known reports](https://github.com/Milepost20Studios/Depths-of-the-Forgotten/issues)
+[Development roadmap](ROADMAP.md) · [Read announcements](https://github.com/Milepost20Studios/Depths-of-the-Forgotten/discussions/categories/announcements) · [Join the discussion](https://github.com/Milepost20Studios/Depths-of-the-Forgotten/discussions) · [Browse known reports](https://github.com/Milepost20Studios/Depths-of-the-Forgotten/issues)
 
 <p align="center"><img src="lantern-divider.png" width="450" alt=""></p>
 
@@ -59,4 +59,3 @@ I develop games in my spare time using Godot, with AI assistance in programming,
 This repository hosts player support, documentation and release news. The game’s source code remains private.
 
 <p align="center"><a href="https://github.com/Milepost20Studios"><img src="lantern-hound.png" width="180" alt="Milepost 20 Studios"></a><br><em>Every decision shapes the journey.</em></p>
-

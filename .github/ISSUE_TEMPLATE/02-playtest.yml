@@ -1,0 +1,43 @@
+name: "Provide Playtest Feedback"
+description: "Share a highlight, a frustration or your first impressions."
+title: "[Playtest] "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping with **Depths of the Forgotten**. Give your report a short, specific title. Only the first question is required. Reports are public, so please leave out personal information and private files."
+  - type: textarea
+    id: experience
+    attributes:
+      label: "What stood out during your expedition?"
+      description: "Even a few minutes of play can help. What made you keep going or stop?"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "What would you change first?"
+      description: "Tell me about a decision, screen or rule that could work better."
+  - type: input
+    id: progress
+    attributes:
+      label: "How far did you get?"
+      description: "A rough play time or deepest floor is enough."
+  - type: dropdown
+    id: archetype
+    attributes:
+      label: "Archetype"
+      options:
+        - "Warrior"
+        - "Ranger"
+        - "Rogue"
+        - "Magic-user"
+        - "Priest"
+  - type: input
+    id: difficulty
+    attributes:
+      label: "Difficulty setting"
+  - type: input
+    id: version
+    attributes:
+      label: "Game version"
+      description: "Copy the version or build number if you know it."

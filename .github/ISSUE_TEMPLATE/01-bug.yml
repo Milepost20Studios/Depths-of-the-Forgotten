@@ -1,0 +1,39 @@
+name: "Report a Bug"
+description: "Report a crash, a broken control or unexpected behavior."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping with **Depths of the Forgotten**. Give your report a short, specific title. Only the first question is required. Reports are public, so please leave out personal information and private files."
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What went wrong?"
+      description: "Tell me what happened and what you expected instead."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Game version"
+      description: "Copy the version or build number if you know it."
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How can I reproduce it?"
+      description: "List the last few actions you took. If it happened only once, that’s useful too."
+  - type: input
+    id: floor
+    attributes:
+      label: "Dungeon floor or location"
+      description: "A floor number, Greyford or a screen name is enough."
+  - type: input
+    id: system
+    attributes:
+      label: "Operating system"
+      description: "Include the Windows version if known."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Screenshot or error message"
+      description: "Attach a cropped screenshot or paste the relevant error text. Remove personal details first."

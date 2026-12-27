@@ -1,0 +1,52 @@
+name: "Report a Balance Concern"
+description: "Flag a fight, ability, item, reward or progression issue."
+title: "[Balance] "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping with **Depths of the Forgotten**. Give your report a short, specific title. Only the first question is required. Reports are public, so please leave out personal information and private files."
+  - type: textarea
+    id: concern
+    attributes:
+      label: "What felt out of balance?"
+      description: "Name the encounter, ability or reward. What happened, and how easy or difficult did it feel?"
+    validations:
+      required: true
+  - type: input
+    id: floor
+    attributes:
+      label: "Dungeon floor or location"
+      description: "A floor number, Greyford or a screen name is enough."
+  - type: dropdown
+    id: archetype
+    attributes:
+      label: "Archetype"
+      options:
+        - "Warrior"
+        - "Ranger"
+        - "Rogue"
+        - "Magic-user"
+        - "Priest"
+  - type: input
+    id: difficulty
+    attributes:
+      label: "Difficulty setting"
+  - type: input
+    id: level
+    attributes:
+      label: "Character level"
+  - type: textarea
+    id: build
+    attributes:
+      label: "Equipment, abilities and companions"
+      description: "Mention anything that affected the outcome, such as a weapon bonus, spell rank or fighting solo."
+  - type: textarea
+    id: frequency
+    attributes:
+      label: "Did it happen more than once?"
+      description: "An estimate is fine. A turn count, damage number or screenshot can help."
+  - type: input
+    id: version
+    attributes:
+      label: "Game version"
+      description: "Copy the version or build number if you know it."
